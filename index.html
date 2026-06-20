@@ -1,0 +1,60 @@
+<div class="card" onclick="openWorkspace()">
+🚀 AI Workspace
+</div>
+
+<script>
+function openWorkspace(){
+
+const chat = document.getElementById("chat");
+
+chat.innerHTML += `
+<div class="message ai">
+<h3>🚀 PakGPT Workspace</h3>
+
+<p>🤖 AI Agents</p>
+<p>📝 Documents</p>
+<p>💻 Code Generator</p>
+<p>📈 Analytics</p>
+
+<hr>
+
+<button onclick="agentMode()">AI Agents</button>
+<button onclick="documentMode()">Documents</button>
+<button onclick="codeMode()">Code Generator</button>
+<button onclick="analyticsMode()">Analytics</button>
+
+</div>
+`;
+
+chat.scrollTop = chat.scrollHeight;
+
+}
+
+function agentMode(){
+document.getElementById("chat").innerHTML += `
+<div class="message ai">
+🤖 AI Agents Ready
+</div>`;
+}
+
+function documentMode(){
+document.getElementById("chat").innerHTML += `
+<div class="message ai">
+📝 Document Creator Ready
+</div>`;
+}
+
+function codeMode(){
+document.getElementById("chat").innerHTML += `
+<div class="message ai">
+💻 Code Generator Ready
+</div>`;
+}
+
+function analyticsMode(){
+document.getElementById("chat").innerHTML += `
+<div class="message ai">
+📈 Analytics Dashboard Ready
+</div>`;
+}
+</script>
